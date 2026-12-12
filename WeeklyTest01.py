@@ -95,7 +95,6 @@ d2 = ExpressDelivery()
 d1.delivery_time()
 d2.delivery_time()
 
-Express Delivery: 20 minutes
 
 
 # 4. Electricity Bill – Method Overriding
