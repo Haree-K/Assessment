@@ -1,29 +1,29 @@
-# # Encapsulation
-# class student:
-#     def __init__(self,name,marks):
-#         self.__name=name
-#         self.__marks=marks
-#
-#     def update_marks(self,marks):
-#         self.__marks=marks
-#         print("marks updated successfully")
-#
-#     def display_details(self):
-#         print("Name:",self.__name)
-#         print("Marks:",self.__marks)
-#
-# s1=student("Hari",370)
-# s1.display_details()
-#
-# s2=student("vishva",330)
-# s2.display_details()
-#
-# s2.update_marks(340)
-# s2.display_details()
-#
-# s2.__marks=310
-# print("After modification")
-# s2.display_details()
+# Encapsulation
+class student:
+    def __init__(self,name,marks):
+        self.__name=name
+        self.__marks=marks
+
+    def update_marks(self,marks):
+        self.__marks=marks
+        print("marks updated successfully")
+
+    def display_details(self):
+        print("Name:",self.__name)
+        print("Marks:",self.__marks)
+
+s1=student("Hari",370)
+s1.display_details()
+
+s2=student("vishva",330)
+s2.display_details()
+
+s2.update_marks(340)
+s2.display_details()
+
+s2.__marks=310
+print("After modification")
+s2.display_details()
 
 
 # Inheritance
