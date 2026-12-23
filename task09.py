@@ -7,7 +7,7 @@ try:
 except IndexError:
     raise print("Invalid index")
 
-File Handling
+# File Handling
 stud_name=input("enter student name:")
 stud_age= input("enter student age:")
 stud_course=input("enter student course:")
